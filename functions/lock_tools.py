@@ -21,7 +21,8 @@ def status(failed):
     return f"active ({left} tries left)"
 
 
-#The seven lines of output required in the assignment to verify the correctness of the results 
+#The seven lines of output required in the assignment to verify the correctness of the results
+
 print(is_locked(2))
 print(is_locked(3))
 print(is_locked(3, 5))
@@ -29,3 +30,4 @@ print(tries_left(1))
 print(tries_left(7))
 print(status(1))
 print(status(4))
+
